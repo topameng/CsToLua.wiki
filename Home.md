@@ -1,2 +1,1 @@
-Welcome to the CsToLua wiki!
-begin
+Welcome to the ToLua# wiki!
