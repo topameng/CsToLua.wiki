@@ -1,4 +1,4 @@
-1. singleton<T> 派生类导出问题
+# Header 1. singleton<T> 派生类导出问题
 通过 _GT(typeof(xxx)).SetBaseType(null) 来绕过模板问题
 
 2. LuaScriptException [string "Global.lua"]: 3 attempt to index global 'System' (a nil value)
