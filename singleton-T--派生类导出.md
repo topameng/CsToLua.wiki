@@ -1,0 +1,1 @@
+通过 _GT(typeof(xxx)).SetBaseType(null) 来绕过模板问题
