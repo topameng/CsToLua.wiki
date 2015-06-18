@@ -12,3 +12,6 @@
 
 **5. Delegate xxx not register**
   * 当一个LuaFunction参数转换为委托参数时发生， 说明你没有注册这个委托类型到lua中。如何注册，参见 Export
+
+**6. LuaScriptExcepn:[string "Golbal.lua"]:1:unexpected symbol near '�'**
+*    字符串编码问题, 修改文件为utf-8编码
