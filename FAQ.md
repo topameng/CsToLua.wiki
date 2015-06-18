@@ -9,3 +9,6 @@
 
 **4. stringWrap.cs(129,32): error CS0214: Pointers and fixed size buffers may only be used in an unsafe context**
   * Editor/Wrap 中ToLua_System_String 丢失。这个目录文件必须保证存在
+
+**5. Delegate {0} not register**
+  * 当一个LuaFunction参数转换为委托参数时发生， 说明你没有注册这个委托类型到lua中。如何注册，参见 Export
