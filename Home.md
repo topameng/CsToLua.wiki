@@ -35,7 +35,7 @@
 **8. u3d类型为null检测. 对于已经为空的 unity object 进行提示。不包括lua主动传递的nil参数(确保当传递nil时，是自己确实想置null).**
 
 *     对于第几个参数以及参数类型进行错误提示，而不是针对整个函数提示，对于排错是十分有益的。工程中发现总是挡不住有人写很长的串式比如:
-*     FindNode(self.transform, "Btn").gameObject:GetComponent(UIWidget.GetClassType()).  
+*     FindNode(self.transform,"Btn").gameObject:GetComponent(UIWidget.GetClassType()).  
 *     虽然可以编码规范来杜绝这种行为，更好的方式是即使出错也能直接提示到精确位置。对于单一函数调用，知道那个参数错误，对于排错速度也是大大有益的
 *     对于c#代码异常，如果是lua调用触发，会报出异常信息，这种出错信息可能会比较宽泛
 
