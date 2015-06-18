@@ -6,5 +6,6 @@
 
 **3. 警告Crete not wrap ulua type: XXXX**
   * 没有产生相应的类型wrap文件，通过反射生成了类型
+
 **4. stringWrap.cs(129,32): error CS0214: Pointers and fixed size buffers may only be used in an unsafe context**
   * Editor/Wrap 中ToLua_System_String 丢失。这个目录文件必须保证存在
