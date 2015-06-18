@@ -2,7 +2,7 @@
   * 使用lua版的 LookRotation 比c#的还要快，测试pc上快了一倍多。推测原因是: 1. luajit对数值计算提升很强。2. c# 四元数进行了跨语言调用。 如果可以直接注册c++对象，一定比c#跑的还快
 
 **2. 可以扩展操作符函数到lua中.  包括为委托函数自定义了 +,- 操作符. 实际代码示例如下:**
-　　*local node = FindNode(self.transform, "BtnGo")
+　　* local node = FindNode(self.transform, "BtnGo")
 　　local go = node.gameObject	
 　　local ev = go:GetComponent(UIEventListener.GetClassType())		
 　　local func = function() print("测试委托 + ") end
