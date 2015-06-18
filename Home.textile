@@ -1,7 +1,7 @@
-# 1.性能就不说。诞生的目的就是100%用lua写代码
+1. 性能就不说。诞生的目的就是100%用lua写代码
   使用lua版的 LookRotation 比c#的还要快，测试pc上快了一倍多。推测原因是: 1. luajit对数值计算提升很强。2. c# 四元数进行了跨语言调用。 如果可以直接注册c++对象，一定比c#跑的还快
 
-2.可以扩展操作符函数到lua中.  包括为委托函数自定义了 +,- 操作符. 实际代码示例如下:
+2. 可以扩展操作符函数到lua中.  包括为委托函数自定义了 +,- 操作符. 实际代码示例如下:
 　　local node = FindNode(self.transform, "BtnGo")
 　　local go = node.gameObject	
 　　local ev = go:GetComponent(UIEventListener.GetClassType())		
@@ -10,9 +10,9 @@
 　　local func = function() print("测试委托2 ") end
 　　ev.onClick = ev.onClick + func
 
-3.更好的控制c#函数可见性, 对于废弃的函数，私有函数都不会导出。 也可以自己配置添加或者删除函数（比如给object对象加了Destroy函数。在u3d Destroy里面加了gc调用）
+3. 更好的控制c#函数可见性, 对于废弃的函数，私有函数都不会导出。 也可以自己配置添加或者删除函数（比如给object对象加了Destroy函数。在u3d Destroy里面加了gc调用）
 
-4.更快的回收内存, 一个Object.Destroy调用后就从c#端删除了对象。避免 gc 缓慢，交叉等等问题. 例如如下代码，在第三行调用要能把gameObject 为nil信息报出来。对于反射（甚至c#）无法实现这个特性
+4. 更快的回收内存, 一个Object.Destroy调用后就从c#端删除了对象。避免 gc 缓慢，交叉等等问题. 例如如下代码，在第三行调用要能把gameObject 为nil信息报出来。对于反射（甚至c#）无法实现这个特性
   因为 unity 延迟删除的特性，其实真的GameObject还没有删除，对于c# 这样写都不会报错。 而我们写逻辑其实希望这种问题能够提前暴露出来。
 　　local newGameObj = GameObject.New('NewObj')
 　　Object.Destroy(newGameObj)   -- 这里也可以采用 newGameObject:Destroy() 方式调用，
