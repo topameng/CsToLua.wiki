@@ -15,3 +15,6 @@
 
 **6. LuaScriptExcepn:[string "Golbal.lua"]:1:unexpected symbol near '�'**
 *    字符串编码问题, 修改文件为utf-8编码
+
+**7. LuaScriptException: [string "Event.lua"]:132: [string "Timer.lua"]:168: attempt to index local 'self' (a nil value)**
+*    在mac luac vm 上出现，见cstolua说明， 自行修改Event.lua
