@@ -18,3 +18,6 @@
 
 **7. LuaScriptException: [string "Event.lua"]:132: [string "Timer.lua"]:168: attempt to index local 'self' (a nil value)**
 *    在mac luac vm 上出现，见cstolua说明， 自行修改Event.lua
+
+**7. 在什么情况可以自动转LuaFunction为委托**
+*    做为非重载函数参数。 做为属性赋值
